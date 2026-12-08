@@ -546,4 +546,214 @@ html {
     .booking h2 {
         font-size: 25px;
     }
+}/* PREMIUM GOLD DESIGN */
+
+:root {
+    --gold: #d4af37;
+    --black: #080808;
+    --dark: #151515;
+}
+
+body {
+    background: var(--black);
+    color: #ffffff;
+}
+
+header {
+    background: rgba(8, 8, 8, 0.96);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.logo {
+    color: var(--gold);
+    letter-spacing: 3px;
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+button,
+.btn {
+    background: linear-gradient(135deg, #f3d778, #b8860b);
+    color: #080808;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+}
+
+section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+h1 span,
+h2 span {
+    color: var(--gold);
+}/* PREMIUM SERVICE CARDS */
+
+.services {
+    background: #080808;
+}
+
+.service-card {
+    background: linear-gradient(145deg, #1c1c1c, #101010);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 14px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.15);
+}
+
+.service-card h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #bdbdbd;
+    line-height: 1.7;
+}
+
+.service-card .price {
+    color: #d4af37;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}/* SMOOTH ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    animation: fadeUp 1s ease;
+}
+
+.hero p {
+    animation: fadeUp 1.3s ease;
+}
+
+.hero .btn {
+    animation: fadeUp 1.6s ease;
+}
+
+.service-card {
+    animation: fadeUp 1s ease;
+}
+
+.btn,
+button {
+    cursor: pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+/* PREMIUM CONTACTS */
+
+.contacts {
+    background: linear-gradient(180deg, #080808, #17130a);
+    text-align: center;
+}
+
+.contacts h2 {
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.contact-card {
+    background: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-5px);
+}
+
+.contact-card h3 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #ccc;
+    font-size: 16px;
+}
+
+.contacts .btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    text-decoration: none;
+}/* FOOTER */
+
+.footer {
+    background: #050505;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.footer h2 {
+    color: #ffffff;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.footer h2 span {
+    color: #d4af37;
+}
+
+.footer p {
+    color: #999;
+    font-size: 14px;
+}
+
+.footer-line {
+    width: 100px;
+    height: 2px;
+    background: #d4af37;
+    margin: 25px auto;
+}
+
+.footer .copyright {
+    font-size: 12px;
+}
+
+.footer .author {
+    color: #d4af37;
+    margin-top: 10px;
 }
